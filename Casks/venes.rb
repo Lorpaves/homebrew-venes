@@ -1,6 +1,6 @@
 cask "venes" do
-  version "0.45.3"
-  sha256 "77f38b33665117f9878a28fcf7c3bd3471dc4119a89da003e3d14608bd7c4836"
+  version "0.45.4"
+  sha256 "8377d6ec7726634bab06ffa81d2dab0fae14336b0273e380636835d1bf458fde"
 
   url "https://github.com/Lorpaves/venes-cli/archive/refs/tags/v#{version}.tar.gz"
   name "Venes CLI"
